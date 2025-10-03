@@ -1,4 +1,4 @@
-.PHONY: test log
+.PHONY: test log dev dev-static cop
 
 # Start the app
 dev:
@@ -6,3 +6,7 @@ dev:
 
 dev-static:
 	./bin/dev static
+
+# Linter
+cop:
+	bin/rubocop
